@@ -7,14 +7,14 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = "manojkrishnappa/devops-pipeline:${GIT_COMMIT}"
+        IMAGE_NAME = "kishorekumarch/devops-pipeline:${GIT_COMMIT}"
     }
 
     stages {
 
         stage('Git Checkout') {
             steps {
-                git url: 'https://github.com/QuntamVector/DevSecOps-AI-Powered.git',
+                git url: 'https://github.com/DevOps-Projects-Kishorekumarchelluri/DevSecOps-AI-Powered.git',
                     branch: 'main'
             }
         }

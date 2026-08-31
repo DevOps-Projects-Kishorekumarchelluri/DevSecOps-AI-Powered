@@ -375,7 +375,7 @@ kubectl apply -f deployment.yml -n quantam
 
 ```bash
 # Clone the repository
-git clone https://github.com/ManojKRISHNAPPA/SnakeGame.git
+git clone https://github.com/DevOps-Projects-Kishorekumarchelluri/SnakeGame.git
 cd SnakeGame
 
 # Run all 73 tests
@@ -418,7 +418,7 @@ systemctl enable ollama
 
 1. New Item → **Pipeline**
 2. Pipeline Definition: **Pipeline script from SCM**
-3. SCM: Git → `https://github.com/ManojKRISHNAPPA/SnakeGame.git`
+3. SCM: Git → `https://github.com/DevOps-Projects-Kishorekumarchelluri/SnakeGame.git`
 4. Branch: `ai-pipeline`
 5. Script Path: `Jenkinsfile-ai`
 
